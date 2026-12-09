@@ -8,7 +8,7 @@ export const REPORTS: Record<string, string> = {
   'maid/lab4': '',
   'maid/lab5': 'reports/maid-lab5.pdf',
   'maid/lab6': '',
-  'maid/sr': '',
+  'maid/sr': 'reports/maid-sr.pdf',
   'tnps/pr1': 'reports/tnps-pr1.pdf',
   'tnps/pr2': 'reports/tnps-pr2.pdf',
   'tnps/lr2': 'reports/tnps-lr2.pdf',
