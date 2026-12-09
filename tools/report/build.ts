@@ -11,6 +11,7 @@ import { maidLab3 } from './labs/maid-lab3'
 import { maidLab5 } from './labs/maid-lab5'
 import { tnpsPr1, tnpsPr2, tnpsPr3, tnpsPr4 } from './labs/tnps'
 import { tnpsLr2, tnpsLr3 } from './labs/tnps-lr'
+import { tnpsKpiz } from './labs/tnps-kpiz'
 import { usrTm } from './labs/usr-tm'
 import type { LabReport } from './types'
 
@@ -25,6 +26,7 @@ const REPORTS: Record<string, LabReport> = {
   'tnps/pr3': tnpsPr3,
   'tnps/pr4': tnpsPr4,
   'tnps/lr3': tnpsLr3,
+  'tnps/kpiz': tnpsKpiz,
   'usr/tm': usrTm,
 }
 
