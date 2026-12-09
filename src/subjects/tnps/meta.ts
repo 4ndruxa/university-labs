@@ -56,5 +56,13 @@ export const tnps: Subject = {
       topic: 'Визначення надійності складних систем з резервуванням',
       component: lazy(() => import('./pages/Lr3')),
     },
+    {
+      id: 'kpiz',
+      short: 'КПІЗ',
+      title: 'Комплексне практичне індивідуальне завдання',
+      kind: 'individual',
+      topic: 'Стохастичний метод оцінки надійності програмного комплексу',
+      component: lazy(() => import('./pages/Kpiz')),
+    },
   ],
 }

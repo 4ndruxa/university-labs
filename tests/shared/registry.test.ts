@@ -21,6 +21,9 @@ describe('Реєстр предметів', () => {
         if (w.kind === 'training') {
           expect(w.short).toBe('Тренінг')
           expect(w.title).toBe('Тренінг та самостійна робота')
+        } else if (w.kind === 'individual') {
+          expect(w.short).not.toMatch(/\d/)
+          expect(w.title).not.toContain('№')
         } else if (w.kind === 'practical') {
           expect(w.short).toBe(`ПР${n}`)
           expect(w.title).toBe(`Практична робота №${n}`)
@@ -35,7 +38,7 @@ describe('Реєстр предметів', () => {
     expect(findSubject('maid')!.works.map((w) => w.short)).toEqual(['ЛР1', 'ЛР2', 'ЛР3', 'ЛР4', 'ЛР5', 'ЛР6'])
   })
   it('ТНПС — роботи в порядку курсу на СДН', () => {
-    expect(findSubject('tnps')!.works.map((w) => w.short)).toEqual(['ПР1', 'ПР2', 'ЛР2', 'ПР3', 'ПР4', 'ЛР3'])
+    expect(findSubject('tnps')!.works.map((w) => w.short)).toEqual(['ПР1', 'ПР2', 'ЛР2', 'ПР3', 'ПР4', 'ЛР3', 'КПІЗ'])
   })
   it('пошук і адреси', () => {
     const maid = findSubject('maid')!

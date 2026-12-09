@@ -4,8 +4,8 @@ export interface Work {
   id: string // #/<subject>/<id>
   short: string // «ЛР1» / «ПР3»
   title: string // «Лабораторна робота №1» / «Практична робота №3»
-  /** Вид роботи; без поля — лабораторна */
-  kind?: 'practical' | 'training'
+  /** Вид роботи; без поля — лабораторна; individual — КПІЗ або самостійна робота (без номера) */
+  kind?: 'practical' | 'training' | 'individual'
   topic: string
   /** Немає сторінки — робота в розробці */
   component?: LazyExoticComponent<ComponentType>
