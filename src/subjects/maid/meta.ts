@@ -39,5 +39,13 @@ export const maid: Subject = {
       component: lazy(() => import('./pages/Lab5')),
     },
     { id: 'lab6', short: 'ЛР6', title: 'Лабораторна робота №6', topic: 'Методи структурної ідентифікації інтервальних систем' },
+    {
+      id: 'sr',
+      short: 'СР',
+      title: 'Самостійна робота',
+      kind: 'individual',
+      topic: 'Оцінювання параметрів статичної системи методом випадкового пошуку',
+      component: lazy(() => import('./pages/Sr')),
+    },
   ],
 }

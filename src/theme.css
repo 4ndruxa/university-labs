@@ -602,3 +602,9 @@ button.matrix-cell:hover {
   stroke: var(--bs-secondary-color);
   stroke-width: 1;
 }
+
+/* МАІД, самостійна робота: хід пошуку з прокруткою */
+.sr-trace {
+  max-height: 340px;
+  overflow-y: auto;
+}
